@@ -9,7 +9,7 @@ We expect this data to be useful to both users and developers. It can be used to
 Currently the repository includes scaling data for the following models:
 
 * [ACCESS-ESM1.6](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-ESM1.6)
-  * [release-piControl-2.0](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-ESM1.6/piControl-2.0.ipynb)
+  * [release-piControl-2.1](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-ESM1.6/piControl-2.1.ipynb)
 * [ACCESS-AM3](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-AM3)
   * [release-n512e-1.0/nci_access_am3](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-AM3/release-n512e-1.0/nci_access_am3.ipynb)
   * [release-n96e-3.0/nci_access_am3](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-AM3/release-n96e-3.0/nci_access_am3.ipynb)
@@ -17,6 +17,7 @@ Currently the repository includes scaling data for the following models:
   * [u-by395/nci_access_ram3](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-rAM3/u-by395/nci_access_ram3.ipynb)
 * [ACCESS-OM3](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-OM3)
   * [dev-MC_100km_jra_ryf](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-OM3/dev-MC_100km_jra_ryf.ipynb)
+  * [dev-MC_100km_jra_ryf: CICE6 cores and block sizes](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-OM3/dev-MC_100km_jra_ryf_cice_blocks.ipynb)
   * [dev-MC_25km_jra_ryf](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-OM3/dev-MC_25km_jra_ryf.ipynb)
   * [dev-MCW_100km_era_iaf](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-OM3/dev-MCW_100km_era_iaf.ipynb)
 * [ACCESS-rOM3](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/ACCESS-rOM3)
@@ -42,6 +43,7 @@ Outdated notebooks can be found in the [archived](https://github.com/ACCESS-NRI/
 
 * [ACCESS-ESM1.6](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/archived/ACCESS-ESM1.6)
   * [dev-preindustrial+concentrations](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/archived/ACCESS-ESM1.6/dev-preindustrial+concentrations.ipynb)
+  * [release-piControl-2.0](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/archived/ACCESS-ESM1.6/piControl-2.0.ipynb)
 * [ACCESS-OM3](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/archived/ACCESS-OM3)
   * [dev-MC_25km_jra_ryf](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/archived/ACCESS-OM3/dev-MC_25km_jra_ryf.ipynb)
 * [ACCESS-rOM3](https://github.com/ACCESS-NRI/access-model-scaling/blob/main/archived/ACCESS-rOM3)

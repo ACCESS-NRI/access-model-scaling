@@ -1,5 +1,5 @@
-git+https://github.com/ACCESS-NRI/access-config-utils
-git+https://github.com/ACCESS-NRI/access-profiling
+access-config-utils==1.0.0
+access-profiling==1.0.0
 git+https://github.com/ACCESS-NRI/access-experiment-generator
 git+https://github.com/ACCESS-NRI/access-experiment-runner
 payu@git+https://github.com/payu-org/payu
